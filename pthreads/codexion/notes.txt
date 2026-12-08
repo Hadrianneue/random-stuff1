@@ -1,0 +1,47 @@
+1) mesa circular
+
+2) minimo 1 programador e 1 pen drive
+
+3) todos precisam de ao menos 2 pen drives para compilar
+
+Logo, 1 programador nao consegue fazer nada.
+
+4) logo usar uma struct de programadores pode ser util.
+uma lista circular permite olhar quem esta na esquerda
+ou direita.
+
+-entao vamos assumir o cenario minimo, 2 coders.
+-a sequencia que o programa quer eh a seguinte:
+
+1) a gente comeca verificando o programador 1
+2) ele tem acesso ao pen drive na direita e na esquerda?
+3) imprime no terminal o numero do programador e que pegou pen drive
+4) imprime o numero do programador e que esta compilando.
+usamos apenas o parametro para verificar quanto tempo esperar compilar.
+5) precisamos notificar que a compilacao terminou`
+6) porem precisamos colocar os pen drives na mesa denovo
+lembrando que usamos a flag dongle_cooldown segurando os pendrives antes de libera-los.
+
+7) imprime que estamos debugando, e dorme no tempo da flag time_to_debug
+
+8) imprime que estamos refatorando, e dorme no tempo da flag time_to_refactor
+
+9) programador tenta adquirar os pen drives novamente.
+
+10) desde o comeco precisamos de uma variavel de tempo
+a time_to_burnout...
+
+por exemplo, programa inicia, um contador interno comeca em 0;
+
+o time_to_burnout eh 1000 milisegundos (1 segundo)
+a gente sempre verifica se a flag de compilar nao estiver igual a 1
+desde que ele se passarao 1 segundo desde que ele compilou ou
+que o programa iniciou, ele eh marcado como burnout e para.
+
+pthread_t p1;
+pthread_t p2;
+pthread_t p3;
+pthread_create(&, NULL, compile, NULL);
+pthread_join(p1, NULL);
+
+
